@@ -1,0 +1,17 @@
+# SonarQube Configuration
+# Copy this file to .env and update with your actual values
+
+# SonarQube Server URL (replace with your network SonarQube URL)
+SONAR_HOST_URL=http://your-sonarqube-server:9000
+
+# SonarQube Authentication Token (your secret key)
+# Generate this token in your SonarQube instance:
+# 1. Go to User > My Account > Security
+# 2. Generate a new token
+SONAR_TOKEN=your-sonarqube-token-here
+
+# Optional: SonarQube Organization (if using SonarCloud or multi-tenant setup)
+# SONAR_ORGANIZATION=your-organization
+
+# Optional: Quality Gate wait timeout (in seconds)
+# SONAR_QUALITYGATE_WAIT=300
